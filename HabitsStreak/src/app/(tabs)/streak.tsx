@@ -1,11 +1,12 @@
 import { Text, View, StyleSheet, Button } from "react-native";
 import { useRouter } from "expo-router";
+import CustomScreenContainer from "@/components/CustomScreenContainer";
 
-export default function streak() {
+export default function Streak() {
   const router = useRouter();
 
     return (
-        <View>
+        <CustomScreenContainer>
             <Button
                 title="Login"
                 onPress={() => router.push("/login")} //cuando se presione tal, 
@@ -22,7 +23,7 @@ export default function streak() {
                 title="Habit 2"
                 onPress={() => router.push("/habit/2")} 
             />
-        </View>
+        </CustomScreenContainer>
         
     );
 }

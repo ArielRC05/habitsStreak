@@ -1,3 +1,12 @@
+import { Pressable, Text, View, StyleSheet, Button } from "react-native";
+import CustomScreenContainer from "@/components/CustomScreenContainer"
 
-export default function create() {
+
+export default function Create() {
+        return (
+              <CustomScreenContainer>
+    
+    
+              </CustomScreenContainer>
+        );
 }

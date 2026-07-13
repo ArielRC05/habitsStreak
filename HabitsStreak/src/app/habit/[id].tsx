@@ -1,7 +1,7 @@
 import { View, Text } from "react-native";
 import { useLocalSearchParams } from "expo-router";
 import { habits } from "../../data/habits";
-
+import CustomScreenContainer from "@/components/CustomScreenContainer"
 export default function Habit() {
 
     const { id } = useLocalSearchParams();
@@ -15,9 +15,9 @@ export default function Habit() {
     }
 
     return (
-        <View>
+        <CustomScreenContainer>
             <Text>{habit.title}</Text>
             <Text>{habit.streak}</Text>
-        </View>
+        </CustomScreenContainer>
     );
 }
