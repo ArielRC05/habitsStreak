@@ -6,8 +6,8 @@ export default function LoginScreen() {
 
   return (
     <CustomScreenContainer>
-      <Text>Login</Text>
-      <Button title="Entrar" onPress={() => router.replace('/(tabs)/streak')} />  
-    </CustomScreenContainer> //                           ^ funcion flecha (arrow function) que igual a escribir digamos function entrar() {etc}
+
+
+    </CustomScreenContainer> 
   );
 }
