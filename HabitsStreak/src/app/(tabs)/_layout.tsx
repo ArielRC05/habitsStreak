@@ -2,7 +2,7 @@ import { Tabs } from "expo-router";
 import { Colors } from "@/theme/colors";
 
 //Icons
-import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons'; //iconos de expo
+import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons'; 
 import Entypo from '@expo/vector-icons/Entypo';
 import Ionicons from '@expo/vector-icons/Ionicons';
 
@@ -18,9 +18,9 @@ export default function TabLayout() {
               tabBarStyle: {
                 backgroundColor: "transparent",
                 position: "absolute",
-                borderTopWidth: 0, //quita la linea gris esa de arriba
-                elevation: 0, //en android quita la sombra
-                shadowOpacity: 0, //en iphone elimina la sombra
+                borderTopWidth: 0, //erases top border
+                elevation: 0, //Android: erases shadow
+                shadowOpacity: 0, //Iphone: erases shadow (i put it but i dont actually have an iphone lol)
               }
             }
           }
